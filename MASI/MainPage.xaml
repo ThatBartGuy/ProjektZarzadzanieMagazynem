@@ -1,0 +1,60 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:MASI"
+             x:Class="MASI.MainPage">
+
+  <Grid ColumnDefinitions="200, *" BackgroundColor="LightGray">
+
+    <VerticalStackLayout Grid.Column="0" Padding="20" Spacing="10" BackgroundColor="#F0F0F0">
+      <Label Text="Typ obiektu:" FontAttributes="Bold" Margin="0,0,0,10"/>
+
+      <RadioButton x:Name="PathRb" Content="Ścieżka" IsChecked="True" />
+      <RadioButton x:Name="ShelfRb" Content="Półka" />
+      <RadioButton x:Name="StairsRb" Content="Schody" />
+      <RadioButton x:Name="LoadingRb" Content="Strefa ładowania" />
+
+      <BoxView HeightRequest="1" Color="Gray" Margin="0,10" />
+
+      <Button Text="Usuń punkt" 
+        Clicked="OnDeleteClicked" 
+        BackgroundColor="DarkGrey" 
+        TextColor="Black"
+        CornerRadius="0"/>
+
+      <Label Text="Opcje grafu:" FontAttributes="Bold" />
+      <HorizontalStackLayout Spacing="5">
+        <CheckBox x:Name="ConnectNodesCb" IsChecked="True" />
+        <Label Text="Łącz" VerticalOptions="Center" FontSize="13" />
+      </HorizontalStackLayout>
+
+      <HorizontalStackLayout Spacing="5">
+        <CheckBox x:Name="EditModeCb" IsChecked="False" />
+        <Label Text="Edycja" VerticalOptions="Center" FontSize="13" />
+      </HorizontalStackLayout>
+
+      <HorizontalStackLayout Spacing="5">
+        <CheckBox x:Name="HidePathsCb" IsChecked="False" CheckedChanged="OnFilterChanged" />
+        <Label Text="Ścieżki" VerticalOptions="Center" FontSize="13" />
+      </HorizontalStackLayout>
+
+      <HorizontalStackLayout Spacing="5">
+        <CheckBox x:Name="GridSnappingCb" IsChecked="True" />
+        <Label Text="Siatka" VerticalOptions="Center" FontSize="13" />
+      </HorizontalStackLayout>
+
+    </VerticalStackLayout>
+
+    <GraphicsView 
+    Grid.Column="1"
+    x:Name="MapCanvas"
+    HeightRequest="600" 
+    WidthRequest="800"
+    BackgroundColor="White">
+      <GraphicsView.GestureRecognizers>
+        <PointerGestureRecognizer 
+            PointerPressed="OnPointerPressed"
+            PointerMoved="OnPointerMoved"/>
+      </GraphicsView.GestureRecognizers>
+    </GraphicsView>
+  </Grid>
+</ContentPage>

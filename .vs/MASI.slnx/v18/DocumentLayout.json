@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\MASI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|c:\\users\\user\\source\\repos\\masi\\masi\\code\\warehousenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|solutionrelative:masi\\code\\warehousenode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|c:\\users\\user\\source\\repos\\masi\\masi\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|solutionrelative:masi\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|c:\\users\\user\\source\\repos\\masi\\masi\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|solutionrelative:masi\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|c:\\users\\user\\source\\repos\\masi\\masi\\code\\warehouseedge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|solutionrelative:masi\\code\\warehouseedge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|c:\\users\\user\\source\\repos\\masi\\masi\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|solutionrelative:masi\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|c:\\users\\user\\source\\repos\\masi\\masi\\code\\graphdrawable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01168AE4-DF4F-1E77-6514-568333462163}|MASI\\MASI.csproj|solutionrelative:masi\\code\\graphdrawable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "MASI\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\AppShell.xaml.cs",
+              "RelativeToolTip": "MASI\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T21:42:48.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MASI\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\MainPage.xaml.cs",
+              "RelativeToolTip": "MASI\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T21:29:04.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WarehouseNode.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\Code\\WarehouseNode.cs",
+              "RelativeDocumentMoniker": "MASI\\Code\\WarehouseNode.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\Code\\WarehouseNode.cs",
+              "RelativeToolTip": "MASI\\Code\\WarehouseNode.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T21:26:59.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WarehouseEdge.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\Code\\WarehouseEdge.cs",
+              "RelativeDocumentMoniker": "MASI\\Code\\WarehouseEdge.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\Code\\WarehouseEdge.cs",
+              "RelativeToolTip": "MASI\\Code\\WarehouseEdge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T22:14:50.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MASI\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\MainPage.xaml",
+              "RelativeToolTip": "MASI\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-05T21:28:45.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GraphDrawable.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\Code\\GraphDrawable.cs",
+              "RelativeDocumentMoniker": "MASI\\Code\\GraphDrawable.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\MASI\\MASI\\Code\\GraphDrawable.cs",
+              "RelativeToolTip": "MASI\\Code\\GraphDrawable.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T21:27:51.195Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
